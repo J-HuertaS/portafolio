@@ -52,7 +52,7 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
   return (
     <div className={s.page}>
       <div className={s.topbar}>
-        <a href="#" className={s.wordmark} aria-label={site.name}>
+        <a href={homeHref(lang)} className={s.wordmark} aria-label={site.name}>
           huertas<span className={s.dot}>.</span>
           <span className={s.wordmarkSub}>/dev</span>
         </a>
@@ -209,12 +209,6 @@ export default async function Home({ params }: PageProps<'/[lang]'>) {
               <span className={s.val}>{r.value}</span>
             </div>
           ))}
-          <div className={cx(s.node, s.nodeNew)}>
-            <span className={s.nodeKey}>{a.newGrowth.key}</span>
-            <span className={cx(s.val, s.valMuted)}>
-              {a.newGrowth.value} {a.newGrowth.note}
-            </span>
-          </div>
         </div>
         <p className={s.fig}>{a.fig}</p>
       </section>

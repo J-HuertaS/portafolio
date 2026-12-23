@@ -52,7 +52,7 @@ const study: CaseStudy = {
               <h3 className={cx(s.h3)}>Logic lives in a single layer</h3>
               <p className={cx(s.pMuted)}>
                 Routes authenticate, validate the shape of the input and call a service; no page or component queries the database. There
-                are 31 services, one per domain, and the pure rules (availability, opening hours, holidays, deposits) live separately with
+                are 34 services, one per domain, and the pure rules (availability, opening hours, holidays, deposits) live separately with
                 their unit tests. A test fails if a route bypasses the layer.
               </p>
             </div>
@@ -209,7 +209,7 @@ const study: CaseStudy = {
           </p>
           <div className={s.stats}>
             <div className={cx(s.stat)}>
-              <span className={cx(s.statValue)}>32</span>
+              <span className={cx(s.statValue)}>34</span>
               <span className={cx(s.statLabel)}>architecture decisions written as ADRs</span>
             </div>
             <div className={cx(s.stat)}>
@@ -217,8 +217,8 @@ const study: CaseStudy = {
               <span className={cx(s.statLabel)}>security policies in the database, tested on every run</span>
             </div>
             <div className={cx(s.stat)}>
-              <span className={cx(s.statValue)}>86</span>
-              <span className={cx(s.statLabel)}>integration suites: 61 API suites per role and 25 in the browser</span>
+              <span className={cx(s.statValue)}>110</span>
+              <span className={cx(s.statLabel)}>integration suites: 72 API suites per role and 38 in the browser</span>
             </div>
             <div className={cx(s.stat)}>
               <span className={cx(s.statValue)}>8 s → 23 ms</span>

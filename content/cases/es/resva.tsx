@@ -52,7 +52,7 @@ const study: CaseStudy = {
               <h3 className={cx(s.h3)}>La lógica vive en una sola capa</h3>
               <p className={cx(s.pMuted)}>
                 Las rutas autentican, validan la forma de la entrada y llaman a un servicio; ninguna página ni componente consulta la base.
-                Son 31 servicios, uno por dominio, y las reglas puras (disponibilidad, horarios, festivos, abonos) viven aparte con sus
+                Son 34 servicios, uno por dominio, y las reglas puras (disponibilidad, horarios, festivos, abonos) viven aparte con sus
                 pruebas unitarias. Una prueba falla si una ruta se salta la capa.
               </p>
             </div>
@@ -203,7 +203,7 @@ const study: CaseStudy = {
           </p>
           <div className={s.stats}>
             <div className={cx(s.stat)}>
-              <span className={cx(s.statValue)}>32</span>
+              <span className={cx(s.statValue)}>34</span>
               <span className={cx(s.statLabel)}>decisiones de arquitectura escritas como ADR</span>
             </div>
             <div className={cx(s.stat)}>
@@ -211,8 +211,8 @@ const study: CaseStudy = {
               <span className={cx(s.statLabel)}>políticas de seguridad en la base, probadas en cada corrida</span>
             </div>
             <div className={cx(s.stat)}>
-              <span className={cx(s.statValue)}>86</span>
-              <span className={cx(s.statLabel)}>suites de integración: 61 de API por rol y 25 en el navegador</span>
+              <span className={cx(s.statValue)}>110</span>
+              <span className={cx(s.statLabel)}>suites de integración: 72 de API por rol y 38 en el navegador</span>
             </div>
             <div className={cx(s.stat)}>
               <span className={cx(s.statValue)}>8 s → 23 ms</span>

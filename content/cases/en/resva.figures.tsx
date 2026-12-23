@@ -665,7 +665,7 @@ export const figure1 = (
                 <span>
                   <b style={{ fontWeight: '600' }}>Postgres</b>
                   <br />
-                  <span style={{ color: 'var(--c-8f8f8f)' }}>49 tables · triggers</span>
+                  <span style={{ color: 'var(--c-8f8f8f)' }}>50 tables · triggers</span>
                 </span>
               </div>
               <div
@@ -1136,7 +1136,7 @@ export const figure1 = (
                 <span>
                   <b style={{ fontWeight: '600' }}>Postgres</b>
                   <br />
-                  <span style={{ color: 'var(--c-8f8f8f)' }}>49 tables · triggers</span>
+                  <span style={{ color: 'var(--c-8f8f8f)' }}>50 tables · triggers</span>
                 </span>
               </div>
               <div
