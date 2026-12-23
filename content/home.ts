@@ -177,12 +177,9 @@ export const home: Record<Lang, HomeContent> = {
     about:
       'Me enfoco en el producto completo, no solo en el código: entender qué necesita el negocio, decidir cómo se construye y llevarlo a producción. Lo que más me interesa es la arquitectura, cómo dividir un sistema para que pueda crecer sin romperse. En mi día a día trabajo con agentes de IA como Claude Code, y los trato como una herramienta más: hay que saber dirigirlos y revisar lo que hacen.',
     currently: [
-      { verb: 'construyendo', text: 'Resva, un SaaS multi-tenant: reorganizando su jerarquía de complejos y sedes.' },
-      { verb: 'estudiando', text: 'arquitectura y calidad de software; Go y Spring Boot, a mano.' },
-      { verb: 'entrenando', text: 'estructuras de datos y algoritmos, un problema a la vez.' },
-      { verb: 'leyendo', text: 'en inglés, un capítulo a la vez.' },
-      { verb: 'viendo', text: 'One Piece, entre despliegues.', aside: '( es una serie larga. )' },
-      { verb: 'abierto a', text: 'trabajo desde enero de 2027: tiempo completo o medio tiempo.', accent: true },
+      { verb: 'construyendo', text: 'Resva, en producción: pagos con Mercado Pago y Wompi, y su primer complejo deportivo empezando a usarla.' },
+      { verb: 'estudiando', text: 'mi trabajo de grado en la UNAL: mejorar el rendimiento y la arquitectura de Spherical Easel, un editor de geometría esférica de código abierto.' },
+      { verb: 'abierto a', text: 'trabajo como ingeniero de software desde enero de 2027: tiempo completo o medio tiempo, remoto o en Bogotá.', accent: true },
     ],
     contactLead: 'Busco mi primer rol como ingeniero de software.',
     contactSub: 'Disponible desde enero de 2027: tiempo completo o medio tiempo, remoto o en Bogotá. Si tienes algo en mente, escríbeme.',
@@ -303,12 +300,9 @@ export const home: Record<Lang, HomeContent> = {
     about:
       'I focus on the whole product, not just the code: understanding what the business needs, deciding how to build it and getting it into production. What interests me most is architecture, how to split a system so it can grow without breaking. Day to day I work with AI agents like Claude Code, and I treat them as one more tool: you have to know how to steer them and review what they do.',
     currently: [
-      { verb: 'building', text: 'Resva, a multi-tenant SaaS: reworking its venue and location hierarchy.' },
-      { verb: 'studying', text: 'software architecture & quality; Go and Spring Boot, by hand.' },
-      { verb: 'training', text: 'data structures & algorithms, one problem at a time.' },
-      { verb: 'reading', text: 'in English, a chapter at a time.' },
-      { verb: 'watching', text: 'One Piece, between deploys.', aside: "( it's a long show. )" },
-      { verb: 'open to', text: 'work from January 2027: full-time or part-time.', accent: true },
+      { verb: 'building', text: 'Resva, live in production: payments through Mercado Pago and Wompi, with its first sports venue onboarding.' },
+      { verb: 'studying', text: 'my UNAL thesis: improving the performance and architecture of Spherical Easel, an open-source spherical geometry editor.' },
+      { verb: 'open to', text: 'software engineering work from January 2027: full-time or part-time, remote or in Bogotá.', accent: true },
     ],
     contactLead: "I'm looking for my first role as a software engineer.",
     contactSub: 'Available from January 2027: full-time or part-time, remote or in Bogotá. If you have something in mind, write to me.',
